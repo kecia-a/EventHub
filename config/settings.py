@@ -38,6 +38,7 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     'rest_framework',
+    'rest_framework.authtoken',
     'accounts',
     'events',
 ]
@@ -129,3 +130,4 @@ MAILERS = {
     },
 }
 
+AUTH_USER_MODEL = 'accounts.CustomUser'
